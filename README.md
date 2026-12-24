@@ -1,21 +1,12 @@
-# Koneat-start
+# Koneat Start
 
-Koneat Start
+Versão **Lite** do ecossistema **Koneat**, projetada para oferecer uma experiência mais simples, leve e acessível.
 
-O Koneat Start é a versão Lite do ecossistema Koneat, projetada para oferecer uma experiência mais simples e acessível.
+## Objetivo
+Disponibilizar uma versão inicial e rápida da plataforma, com espaço para validação, melhorias e evolução contínua.
 
-Objetivo
+## Links
+- **Website:** https://start.koneat.com/
 
-Disponibilizar uma versão inicial e leve da plataforma, com espaço para melhorias e evolução.
-
-Website
-
-https://start.koneat.com/
-
-Desenvolvido por
-
-Systendance
-
-Status
-
-Em desenvolvimento.
+**Desenvolvido por:** Systendance  
+**Status:** Em desenvolvimento.
